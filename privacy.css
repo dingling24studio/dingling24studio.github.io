@@ -14,3 +14,17 @@
 .policy main p:not(.kicker,.date){line-height:1.8}
 .policy footer a,footer .privacy-link{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.foot-links,.actions{display:flex;gap:0 18px;flex-wrap:wrap;justify-content:center}
+.foot-links a{display:inline-flex;align-items:center;min-height:44px}
+.foot-links a:hover{color:var(--green);text-decoration:underline}
+.help img{float:right;margin-left:8px}
+.help strong{font:24px/1.4 Jua,sans-serif}
+.policy details{margin-top:14px;border-radius:16px;background:#fffef9;border:1px solid #eadfce;padding:0 18px}
+.policy summary{cursor:pointer;font-weight:700;padding:16px 0;color:var(--green)}
+.policy details p{padding-bottom:18px}
+.policy ol{padding-left:22px;margin:0 0 16px}
+.policy li+li{margin-top:10px}
+.actions{margin:18px 0;gap:10px;justify-content:start}
+.policy main .write{padding:12px 18px;background:var(--green);border-radius:30px;color:white;text-decoration:none}
+.policy main .write+ .write{background:#d8f4e7;color:#153f37}
+@media(max-width:400px){.foot-links{gap:0 12px;font-size:13px}.help img{width:46px;height:46px}.help strong{font-size:20px}.policy main .write{font-size:14px;padding:12px 14px}}

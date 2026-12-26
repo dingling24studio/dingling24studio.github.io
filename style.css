@@ -65,11 +65,6 @@ dialog button{background:var(--blue);color:white;border-radius:100px;width:44px;
 #shot{display:block;margin:auto;max-width:94vw;height:72vh;height:72dvh;object-fit:contain}
 .bar{padding:12px;gap:8px;text-align:center}
 .bar small{display:block}
-#info{width:580px;padding:48px 28px 32px}
-#info h2{font-size:28px}
-#info h3{font-size:21px;margin-top:20px}
-#info p{margin:12px 0}
-#info a{color:var(--green);text-decoration:underline}
 @media(min-width:1700px){.scene{background-size:1100px auto;left:41%;mask-image:linear-gradient(90deg,transparent,#000 30%,#000 78%,transparent)}.small{display:block}}
 @media(max-width:1050px){.cards{grid-template-columns:1.8fr 1fr}.intro{padding:88px 0 114px}.contact{flex-wrap:wrap}.contact div:last-child{width:100%}.store{padding:28px 5%}.phone{width:38%}.small{display:block}.scene{left:33%}}
 @media(max-width:780px){
