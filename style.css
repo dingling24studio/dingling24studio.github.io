@@ -1,0 +1,105 @@
+@font-face{font-family:Jua;src:url(assets/jua.ttf);font-display:swap}
+@font-face{font-family:Pretendard;src:url(assets/pretendard.woff2);font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}
+:root{--milk:#fff9ed;--dark:#352c36;--green:#14665b;--mint:#96eed6;--blue:#282743}
+html{scroll-behavior:smooth}
+body{background:var(--milk);margin:0;color:var(--dark);font:16px/1.65 Pretendard,"Noto Sans CJK KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{width:min(1140px,89%);margin:auto}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+button{background:none;border:0;font:inherit;padding:0}
+button:focus-visible,a:focus-visible{outline:3px solid #f89956;outline-offset:4px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.brand{font:normal 1em/1.17 Jua,sans-serif;letter-spacing:-.025em}
+header .wrap,nav,.brand,footer .wrap,.contact,.studio,.bar{display:flex;align-items:center;justify-content:space-between}
+header .wrap{height:80px}
+.brand{gap:12px;font-size:26px}
+.brand img,.app{border-radius:29%}
+nav{gap:36px;font-weight:700}
+nav a:last-child{border:1.5px solid var(--dark);border-radius:60px;padding:6px 19px}
+nav a:hover,footer button:hover{color:var(--green);text-decoration:underline}
+.hero{background:radial-gradient(ellipse at 28% 96%,#684a65,transparent 65%),#292c51;position:relative;isolation:isolate;color:var(--milk);overflow:hidden}
+.scene{position:absolute;inset:0 0 0 36%;z-index:-1;background:url(assets/title-bg-sign.webp) center 48%/cover no-repeat;mask-image:linear-gradient(90deg,transparent,#000 36%)}
+.hero:before{content:"";position:absolute;width:4px;height:4px;background:#ffdc99;border-radius:50%;left:4%;top:19%;box-shadow:14vw -40px #ffecb9,25vw 7px #fca,32vw -31px #fff6,34vw 320px #ffe9,27vw 295px #ffc87e,4vw 350px #fff8,21vw 385px #ffe7ba,3vw 130px #fff7}
+.intro{padding:110px 0 135px}
+.kicker{font:bold 13px/1.4 Pretendard,sans-serif;color:var(--green);letter-spacing:.18em;margin-bottom:12px}
+.hero .kicker{color:var(--mint);margin-bottom:22px}
+h1{font-size:clamp(40px,4.25vw,70px);text-shadow:0 3px 12px #35264550}
+em{font-style:normal;color:#ffdd92}
+.small{display:none}
+.sub{font-size:18px;line-height:1.7;margin:22px 0 32px;color:#fff3eb}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:22px;font-weight:750;border-radius:100px;padding:14px 26px;background:var(--mint);color:#143f3b;transition:transform .2s}
+.btn:hover,.phone:hover{transform:translateY(-4px)}
+.wave{width:100%;height:44px;position:absolute;bottom:-1px;left:0}
+.games{padding:68px 0 92px}
+h2{font-size:42px}
+.cards{display:grid;grid-template-columns:2.1fr 1fr;gap:24px;margin-top:30px}
+article{border-radius:30px}
+.store{display:flex;align-items:center;gap:5%;background:linear-gradient(130deg,#dbf4e5,#bde7d6);padding:36px 5%;color:#15473d}
+.app{box-shadow:0 4px 0 #22574724;margin-bottom:12px}
+h3{font-size:34px;margin-bottom:6px}
+strong{font-size:15px;color:#156553}
+.copy{flex:1}
+.copy p{margin:15px 0 24px;max-width:23em}
+.copy .btn{background:var(--green);color:white;padding:11px 21px}
+.phone{width:32%;max-width:190px;border:6px solid #373139;border-radius:25px;overflow:hidden;box-shadow:0 10px 24px #215a4330;transition:transform .25s}
+.phone img{width:100%;display:block}
+.soon{color:#503f63;background:radial-gradient(#a887c535 1px,transparent 1.5px) center/22px 22px,#eee6fa;text-align:center;display:grid;justify-items:center;align-content:center;padding:32px 16px}
+.soon svg{margin-bottom:26px}
+.soon p{font-weight:700;color:#6e5987}
+#about{background:#faecd4}
+.studio,.contact{padding:70px 0;gap:24px}
+.studio>p{width:54%;font-size:18px}
+.contact h2{font-size:32px}
+.contact div:nth-child(2){flex:1}
+.contact img{transform:rotate(-12deg)}
+.contact a{font-weight:750;color:var(--green);text-decoration:underline;text-underline-offset:4px}
+#copy{border:1px solid #d7c7b3;border-radius:30px;padding:9px 14px;margin-left:14px;font-weight:650;font-size:14px}
+footer{border-top:1px solid #eadfce;font-size:14px}
+footer .wrap{padding:20px 0}
+footer button{margin-left:20px;min-height:44px}
+dialog{border:0;border-radius:24px;background:var(--milk);color:var(--dark);max-width:94vw;max-height:94dvh;padding:0}
+body:has(dialog[open]){overflow:hidden}
+dialog::backdrop{background:#151428cc}
+dialog form{position:absolute;top:10px;right:10px}
+dialog button{background:var(--blue);color:white;border-radius:100px;width:44px;height:44px;font:24px sans-serif}
+#shot{display:block;margin:auto;max-width:94vw;height:72vh;height:72dvh;object-fit:contain}
+.bar{padding:12px;gap:8px;text-align:center}
+.bar small{display:block}
+#info{width:580px;padding:48px 28px 32px}
+#info h2{font-size:28px}
+#info h3{font-size:21px;margin-top:20px}
+#info p{margin:12px 0}
+#info a{color:var(--green);text-decoration:underline}
+@media(min-width:1700px){.scene{background-size:1100px auto;left:41%;mask-image:linear-gradient(90deg,transparent,#000 30%,#000 78%,transparent)}.small{display:block}}
+@media(max-width:1050px){.cards{grid-template-columns:1.8fr 1fr}.intro{padding:88px 0 114px}.contact{flex-wrap:wrap}.contact div:last-child{width:100%}.store{padding:28px 5%}.phone{width:38%}.small{display:block}.scene{left:33%}}
+@media(max-width:780px){
+.wrap{width:90%}header .wrap{height:66px}.brand{font-size:21px;gap:7px}.brand img{width:34px;height:34px}nav{gap:14px;font-size:14px}nav a:last-child{padding:6px 12px}nav span{display:none}
+.cards{grid-template-columns:1fr}.studio{display:block}.studio>p{width:auto;margin-top:16px;font-size:16px}
+.scene{left:28%;background-position:52% 50%}.intro{padding:66px 0 98px}.sub{font-size:15px}
+}
+@media(max-width:640px){
+.hero{background:#312e51}.hero:before{display:none}
+.scene{inset:0 0 auto;height:min(92vw,460px);background-position:50% 44%;mask-image:linear-gradient(black 69%,transparent)}
+.intro{padding:min(78vw,390px) 0 68px;text-align:center}
+.hero .kicker{font-size:11px;margin-bottom:12px}.small{display:none}
+h1{font-size:clamp(28px,8.05vw,42px);line-height:1.25}.sub{margin:14px 0 20px;font-size:clamp(13px,3.8vw,16px)}
+.wave{height:22px}.btn{padding:11px 21px;font-size:15px}
+.games{padding:38px 0 44px}h2{font-size:33px}.kicker{font-size:11px;margin-bottom:6px}.cards{gap:18px;margin-top:18px}
+article{border-radius:22px}.store{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:12px;padding:24px 18px}
+.copy{display:contents}.app{width:54px;height:54px;align-self:end;margin-bottom:0}.copy h3{align-self:start;margin:0}.copy strong{align-self:start}
+.phone{grid-column:2;grid-row:1/5;width:100%;max-width:138px;justify-self:center;border-width:4px;border-radius:16px}
+.copy p{grid-column:1/-1;grid-row:5;margin:4px 0;font-size:15px;max-width:none}.copy .btn{font-size:14px;padding:10px 12px;gap:6px;align-self:start}
+h3{font-size:29px}strong{font-size:14px}.soon svg{width:84px;height:80px;margin-bottom:15px}
+.studio,.contact{padding:40px 0}.contact{gap:14px}.contact h2{font-size:25px}.contact img{width:54px;height:54px}.contact p{font-size:14px}.contact a{font-size:15px}#copy{font-size:12px;margin-left:8px;padding:8px 10px}
+footer .wrap{flex-direction:column-reverse;padding:8px 0 20px}footer button{margin:0 10px}
+}
+@media(max-width:390px){nav{gap:10px;font-size:13px}nav a:last-child{padding:5px 8px}.brand{font-size:18px}.brand img{width:30px;height:30px}.copy .btn span{display:none}.contact a{font-size:13px}.store{padding:18px 12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(min-width:641px){
+.small{display:block}
+.scene{left:auto;width:min(61%,755px);background-position:center 40%;mask-image:linear-gradient(90deg,transparent,#000 31%)}
+.intro{padding:92px 0 112px}
+}
+@media(min-width:1500px){.scene{width:780px;right:calc(50% - 760px);background-size:cover;mask-image:linear-gradient(90deg,transparent,#000 23%,#000 82%,transparent)}}
+@media(min-width:641px) and (max-width:920px){.scene{width:60%;background-position:49% 45%}.intro{padding:60px 0 88px}h1{font-size:4.85vw}.sub{font-size:1.8vw}}
+@media(max-width:640px){.copy strong span{display:block}.copy strong i{display:none}.copy strong{font-size:13px}.small{display:block}.intro h1{font-size:clamp(30px,9vw,44px)}}
