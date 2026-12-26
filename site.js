@@ -21,10 +21,7 @@ get('shot').ontouchend=e=>{
   const dx=e.changedTouches[0].clientX-start;
   if(Math.abs(dx)>45)show(index-Math.sign(dx));
 };
-document.querySelectorAll('[data-info]').forEach(el=>el.onclick=()=>{
-  for(const id of ['terms','privacy'])get(id).hidden=id!==el.dataset.info;
-  get('info').showModal();
-});
+get('open-terms').onclick=()=>get('info').showModal();
 get('copy').onclick=async()=>{
   try{
     await navigator.clipboard.writeText('dingling24.studio@gmail.com');
