@@ -3,9 +3,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>딸랑24스튜디오 · Dingling24 Studio</title>
-<meta name="description" content="딸랑24스튜디오의 게임을 만나보세요. 편의점 경영 게임 딸랑24와 딸랑꼬마군단을 소개합니다.">
+<meta name="description" content="딸랑24스튜디오의 게임을 만나보세요. 편의점 경영 게임 딸랑24, 방치형 RPG 딸랑꼬마군단, 추리 퍼즐 딸랑수상해를 소개합니다.">
 <link rel="icon" href="assets/icon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=4">
 <link rel="stylesheet" href="privacy.css?v=3">
 <header id="top"><div class="wrap"><a class="brand" href="#top"><img src="assets/icon.png" width="42" height="42" alt="">딸랑24스튜디오</a>
 <nav><a href="#games">게임</a><a href="#about">스튜디오</a><a href="support.html">문의<span> ↗</span></a></nav></div></header>
@@ -24,24 +24,29 @@
 <section class="wrap games" id="games">
 <p class="kicker">OUR GAMES</p><h2>우리의 게임</h2>
 <div class="cards">
-<article class="store">
+<article class="store" id="ddalrang24">
 <div class="copy"><img class="app" alt="" src="assets/icon.png" width="68" height="68">
 <h3>딸랑24</h3><strong>편의점 경영 시뮬레이션<i> · </i><span>개발 중</span></strong>
-<p>학교 앞부터 역세권까지, 7개 상권에서 나만의 편의점을 열어 보세요. 진열대를 옮기고, 날씨에 맞춰 발주하고, 마감 할인으로 남은 재고까지 알뜰하게! 한 시즌 28일 동안 얼마를 벌 수 있을까요?</p>
-<button class="btn" id="open">게임 화면 보기 <span>↗</span></button></div>
-<button class="phone" aria-label="딸랑24 영업 화면 확대"><img src="assets/shop.png" alt="딸랑24의 낮 영업 화면"></button>
+<p>오늘은 비가 온대요. 우산을 더 들여놓을까요, 단골이 부탁한 간식을 먼저 채울까요? 7개 상권 중 한 곳을 골라 계절에 맞춰 매대를 꾸미고 특별 주문을 받아 보세요. 한 시즌 28일, 우리 가게의 명성은 얼마나 높아질까요?</p>
+<button class="btn" data-gallery="shop">게임 화면 보기 <span>↗</span></button></div>
+<button class="phone" data-gallery="shop" aria-label="딸랑24 영업 화면 확대"><img src="assets/shop.png" alt="딸랑24의 낮 영업 화면"></button>
 </article>
-<article class="soon">
-<svg width="120" height="112" viewBox="0 0 120 112" aria-hidden="true" fill="none" stroke="#664d80" stroke-width="4" stroke-linejoin="round">
-<path d="M22 44L60 26 98 44V87L60 105 22 87Z" fill="#c8b6e8"/><path d="M22 44L60 62 98 44V87L60 105V62" fill="#a790cf"/><path d="M22 44L60 26 98 44 60 62Z" fill="#fff7d9"/><path d="M39 36L77 54V70L84 63 90 65V48L51 30Z" fill="#ffcf77"/>
-<path d="M9 18v14m-7-7h14m81-13v20m-10-10h20M8 66v10M3 71h10" stroke-linecap="round" stroke-width="3"/>
-</svg>
-<h3>딸랑꼬마군단</h3><p>소개 준비 중</p>
+<article class="feature legion" id="little-legion">
+<button class="art" data-gallery="legion" aria-label="딸랑꼬마군단 표지 확대"><img src="assets/legion.png" loading="lazy" alt="잃어버린 종소리를 찾아 떠나는 꼬마 원정대"></button>
+<div><h3>딸랑꼬마군단</h3><strong>방치형 RPG · 개발 중</strong>
+<p>다섯 대장과 서른 명의 부하가 잃어버린 종소리를 찾아 떠납니다. 장비를 고르고 분대를 편성해 30초 안에 보스를 쓰러뜨려 보세요. 12개 지역, 1,200개 스테이지 너머로 무한 원정이 이어집니다.</p>
+<button class="btn" data-gallery="legion">원정대 크게 보기 <span aria-hidden="true">↗</span></button></div>
+</article>
+<article class="feature mystery" id="suspicious">
+<button class="art" data-gallery="case" aria-label="딸랑수상해 화면 확대"><img src="assets/case-title.png" loading="lazy" alt="빵집 골목에 도착한 강아지 탐정"><img src="assets/case-sound.png" loading="lazy" alt="화살표를 따라 종소리를 추적하는 퍼즐"></button>
+<div><h3>딸랑수상해</h3><strong>추리 퍼즐 · 개발 중</strong>
+<p>딸기 케이크가 사라졌어요! 강아지 탐정과 함께 화살표를 따라 종을 울려 보세요. 종소리는 어디서 끊겼을까요? 빵집 골목부터 별빛 종탑까지 33개 사건에서 소리를 막은 범인을 찾아보세요.</p>
+<button class="btn" data-gallery="case">수사 화면 보기 <span aria-hidden="true">↗</span></button></div>
 </article>
 </div></section>
 <section id="about"><div class="wrap studio">
 <div><p class="kicker">ABOUT US</p><h2>딸랑24스튜디오</h2></div>
-<p>딸랑24스튜디오는 일상에서 게임의 재미를 찾는 작은 모바일 게임 개발사입니다. 손님이 자주 찾는 간식을 눈에 띄는 곳에 놓는 일처럼, 내 선택에 따라 달라지는 작은 순간들을 게임에 담습니다.</p>
+<p>딸랑24스튜디오는 일상에서 게임의 재미를 찾는 작은 모바일 게임 개발사입니다. 편의점 문이 열릴 때, 원정대가 출발할 때, 탐정이 단서를 발견할 때. 세 게임을 잇는 작은 종소리에 귀 기울여 보세요.</p>
 </div></section>
 <section id="contact" class="wrap contact">
 <img alt="" width="86" height="86" src="assets/banana-milk.png">
@@ -53,5 +58,5 @@
 <footer><div class="wrap"><span>© Dingling24 Studio</span><div class="foot-links"><a href="support.html">고객지원</a><a href="terms.html">이용약관</a><a href="privacy.html">개인정보처리방침</a></div></div></footer>
 <dialog id="gallery" aria-label="딸랑24 개발 화면"><form method="dialog"><button aria-label="닫기">×</button></form>
 <img alt="" id="shot"><div class="bar"><button aria-label="이전 화면" id="prev">←</button><div><b id="caption"></b><small>개발 중인 화면입니다.</small></div><button aria-label="다음 화면" id="next">→</button></div></dialog>
-<script src="site.js?v=3"></script>
+<script src="site.js?v=4"></script>
 </html>

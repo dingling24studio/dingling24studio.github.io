@@ -1,14 +1,26 @@
 const get = id => document.getElementById(id);
-const shots = [['shop','낮 영업'],['layout','매장 배치'],['price','가격과 행사'],['snow','눈 내리는 날'],['night','새벽 영업']];
+const galleries = {shop: [['shop','낮 영업'],['layout','매장 배치'],['price','가격과 행사'],['snow','눈 내리는 날'],['night','새벽 영업']],
+  legion: [['legion','원정대 표지']],
+  case: [['case-title','빵집 골목'],['case-sound','종소리 추적'],['case-book','사건 수첩']]
+};
+let shots=galleries.shop, game='딸랑24';
 let index = 0;
 function show(i){
   index = (i+shots.length)%shots.length;
   const [file,title] = shots[index];
   get('shot').src='assets/'+file+'.png';
-  get('shot').alt='딸랑24 '+title;
-  get('caption').textContent=title+'  ·  '+(index+1)+' / '+shots.length;
+  get('shot').alt=game+' '+title;
+  get('caption').textContent=title+(shots.length>1?'  ·  '+(index+1)+' / '+shots.length:'');
 }
-document.querySelectorAll('#open,.phone').forEach(el=>el.onclick=()=>{show(0);get('gallery').showModal()});
+document.querySelectorAll('[data-gallery]').forEach(el=>el.onclick=()=>{
+  shots=galleries[el.dataset.gallery];
+  game=el.closest('article').querySelector('h3').textContent;
+  get('gallery').setAttribute('aria-label',game+' 개발 화면');
+  get('gallery').classList.toggle('single',shots.length===1);
+  get('prev').hidden=get('next').hidden=shots.length===1;
+  show(0);
+  get('gallery').showModal();
+});
 get('prev').onclick=()=>show(index-1);
 get('next').onclick=()=>show(index+1);
 get('gallery').onkeydown=e=>{
