@@ -54,12 +54,13 @@ strong{font-size:15px;color:#156553}
 footer{border-top:1px solid #eadfce;font-size:14px}
 footer .wrap{padding:20px 0}
 footer button{margin-left:20px;min-height:44px}
-dialog{border:0;border-radius:24px;background:var(--milk);color:var(--dark);max-width:94vw;max-height:94dvh;padding:0}
+dialog{border:0;border-radius:24px;background:var(--milk);color:var(--dark);min-width:min(300px,94vw);max-width:94vw;max-height:94dvh;padding:0}
 body:has(dialog[open]){overflow:hidden}
 dialog::backdrop{background:#151428cc}
-dialog form{position:absolute;top:10px;right:10px}
+dialog form{display:flex;align-items:center;justify-content:space-between;padding:6px 12px 6px 20px}
+dialog form strong{font:normal 21px Jua,sans-serif}
 dialog button{background:var(--blue);color:white;border-radius:100px;width:44px;height:44px;font:24px sans-serif}
-#shot{display:block;margin:auto;max-width:94vw;height:72vh;height:72dvh;object-fit:contain}
+#shot{display:block;margin:auto;max-width:94vw;height:72vh;height:min(72dvh,calc(94dvh - 150px),167vw);object-fit:contain}
 .bar{padding:12px;gap:8px;text-align:center}
 .bar small{display:block}
 @media(min-width:1700px){.scene{background-size:1100px auto;left:41%;mask-image:linear-gradient(90deg,transparent,#000 30%,#000 78%,transparent)}.small{display:block}}
@@ -112,9 +113,8 @@ footer .wrap{flex-direction:column-reverse;padding:8px 0 20px}footer button{marg
 .mystery .art img{height:90%;border:3px solid #53362c;border-radius:14px;box-shadow:0 5px 12px #8b4f3a3d}
 .mystery .art img:first-child{transform:rotate(-5deg)}
 .mystery .art img+img{transform:rotate(5deg)}
-dialog form{z-index:1}
-dialog.single .bar{justify-content:center}
-dialog.single #shot{height:auto;width:min(1100px,94vw);max-height:75dvh}
+dialog.landscape #shot{width:min(1152px,94vw);height:auto;aspect-ratio:16/9;max-height:calc(94dvh - 150px)}
+@media(max-height:480px){#shot{height:calc(94dvh - 116px)}dialog.landscape #shot{max-height:calc(94dvh - 116px);width:auto}.bar{padding:6px}.bar small{display:none}}
 @media(min-width:641px){.store{padding:32px 8%;justify-content:space-between}.store .copy{max-width:60%}.store .copy p{max-width:32em;font-size:17px}.store .phone{width:29%;max-width:160px}}
 @media(max-width:640px){.feature>div{padding:20px}.feature .btn{font-size:14px}.feature p{font-size:15px}.mystery .art img{border-width:2px;border-radius:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.art img,.btn,.phone{transition:none}}
